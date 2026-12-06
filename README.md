@@ -1,6 +1,6 @@
 # Hi, I'm Aurélien 👋
 
-**Machine Learning Engineer · Madrid, Spain**
+**Machine Learning Engineer**
 
 I build production ML pipelines, from raw data to monitored predictions. My background is in data and machine learning for corporate and investment banking.
 
