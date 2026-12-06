@@ -35,4 +35,4 @@ I build production ML pipelines, from raw data to monitored predictions. My back
 ## Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aurelien--darracq-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aurelien-darracq)
-[![Portfolio](https://img.shields.io/badge/Portfolio%20%26%20blog-aurelpow.github.io-222222?style=flat-square&logo=githubpages&logoColor=white)](https://aurelpow.github.io/portofolio-website/)
+[![Portfolio](https://img.shields.io/badge/Portfolio%20%26%20blog-aurelpow.github.io-222222?style=flat-square&logo=githubpages&logoColor=white)](https://aurelpow.github.io/portfolio-website/)
